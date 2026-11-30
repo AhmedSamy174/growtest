@@ -1,7 +1,7 @@
 # Article queue (one per week, Mondays)
 
 1. Drip irrigation kits, emitters, filters and pressure regulators — reviewed by Eng. Osama Samy (Arabic first, then English)
-2. DLI / watts-per-plant calculator page (interactive)
+2. DLI / watts-per-plant calculator page (interactive) — DONE 2026-11-30 (section #dli)
 3. How to measure PPFD with a $30 quantum/lux meter (and when lux is wrong)
 4. Smart irrigation timers and controllers (Rachio, Orbit B-hyve, Netro) — Osama
 5. Seed-starting heat mats and propagation domes
